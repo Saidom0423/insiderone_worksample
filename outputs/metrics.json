@@ -1,0 +1,487 @@
+{
+  "dataset_summary": {
+    "total_job_descriptions": 50,
+    "taxonomy_size": 54,
+    "total_predicted_tags": 200,
+    "total_ground_truth_skills": 227,
+    "total_required_skills": 177,
+    "total_preferred_skills": 50
+  },
+  "micro_averaged_metrics": {
+    "true_positives": 154,
+    "false_positives": 46,
+    "false_negatives": 73,
+    "tag_precision": 0.77,
+    "tag_precision_pct": 77.0,
+    "precision_denominator": 200,
+    "skill_recall": 0.6784,
+    "skill_recall_pct": 67.84,
+    "recall_denominator": 227,
+    "f1_score": 0.7213,
+    "f1_score_pct": 72.13
+  },
+  "job_level_summary": {
+    "exact_match_jobs": 2,
+    "jobs_with_at_least_one_fp": 33,
+    "jobs_with_at_least_one_fn": 42,
+    "mean_fp_per_job": 0.92,
+    "mean_fn_per_job": 1.46,
+    "mean_errors_per_job": 2.38,
+    "per_job_error_counts": [
+      {
+        "jd_id": "JD001",
+        "tp": 3,
+        "fp": 1,
+        "fn": 1,
+        "total_errors": 2
+      },
+      {
+        "jd_id": "JD002",
+        "tp": 3,
+        "fp": 0,
+        "fn": 2,
+        "total_errors": 2
+      },
+      {
+        "jd_id": "JD003",
+        "tp": 3,
+        "fp": 2,
+        "fn": 3,
+        "total_errors": 5
+      },
+      {
+        "jd_id": "JD004",
+        "tp": 4,
+        "fp": 1,
+        "fn": 0,
+        "total_errors": 1
+      },
+      {
+        "jd_id": "JD005",
+        "tp": 5,
+        "fp": 1,
+        "fn": 0,
+        "total_errors": 1
+      },
+      {
+        "jd_id": "JD006",
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "total_errors": 1
+      },
+      {
+        "jd_id": "JD007",
+        "tp": 3,
+        "fp": 2,
+        "fn": 2,
+        "total_errors": 4
+      },
+      {
+        "jd_id": "JD008",
+        "tp": 4,
+        "fp": 1,
+        "fn": 2,
+        "total_errors": 3
+      },
+      {
+        "jd_id": "JD009",
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "total_errors": 1
+      },
+      {
+        "jd_id": "JD010",
+        "tp": 1,
+        "fp": 0,
+        "fn": 3,
+        "total_errors": 3
+      },
+      {
+        "jd_id": "JD011",
+        "tp": 6,
+        "fp": 1,
+        "fn": 0,
+        "total_errors": 1
+      },
+      {
+        "jd_id": "JD012",
+        "tp": 3,
+        "fp": 1,
+        "fn": 1,
+        "total_errors": 2
+      },
+      {
+        "jd_id": "JD013",
+        "tp": 1,
+        "fp": 2,
+        "fn": 3,
+        "total_errors": 5
+      },
+      {
+        "jd_id": "JD014",
+        "tp": 2,
+        "fp": 0,
+        "fn": 2,
+        "total_errors": 2
+      },
+      {
+        "jd_id": "JD015",
+        "tp": 3,
+        "fp": 1,
+        "fn": 2,
+        "total_errors": 3
+      },
+      {
+        "jd_id": "JD016",
+        "tp": 2,
+        "fp": 0,
+        "fn": 2,
+        "total_errors": 2
+      },
+      {
+        "jd_id": "JD017",
+        "tp": 2,
+        "fp": 1,
+        "fn": 2,
+        "total_errors": 3
+      },
+      {
+        "jd_id": "JD018",
+        "tp": 4,
+        "fp": 1,
+        "fn": 1,
+        "total_errors": 2
+      },
+      {
+        "jd_id": "JD019",
+        "tp": 2,
+        "fp": 1,
+        "fn": 2,
+        "total_errors": 3
+      },
+      {
+        "jd_id": "JD020",
+        "tp": 2,
+        "fp": 1,
+        "fn": 2,
+        "total_errors": 3
+      },
+      {
+        "jd_id": "JD021",
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "total_errors": 1
+      },
+      {
+        "jd_id": "JD022",
+        "tp": 4,
+        "fp": 1,
+        "fn": 2,
+        "total_errors": 3
+      },
+      {
+        "jd_id": "JD023",
+        "tp": 3,
+        "fp": 3,
+        "fn": 2,
+        "total_errors": 5
+      },
+      {
+        "jd_id": "JD024",
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "total_errors": 1
+      },
+      {
+        "jd_id": "JD025",
+        "tp": 3,
+        "fp": 2,
+        "fn": 1,
+        "total_errors": 3
+      },
+      {
+        "jd_id": "JD026",
+        "tp": 3,
+        "fp": 1,
+        "fn": 1,
+        "total_errors": 2
+      },
+      {
+        "jd_id": "JD027",
+        "tp": 1,
+        "fp": 2,
+        "fn": 4,
+        "total_errors": 6
+      },
+      {
+        "jd_id": "JD028",
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "total_errors": 1
+      },
+      {
+        "jd_id": "JD029",
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "total_errors": 1
+      },
+      {
+        "jd_id": "JD030",
+        "tp": 2,
+        "fp": 3,
+        "fn": 2,
+        "total_errors": 5
+      },
+      {
+        "jd_id": "JD031",
+        "tp": 3,
+        "fp": 2,
+        "fn": 2,
+        "total_errors": 4
+      },
+      {
+        "jd_id": "JD032",
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "total_errors": 1
+      },
+      {
+        "jd_id": "JD033",
+        "tp": 3,
+        "fp": 1,
+        "fn": 2,
+        "total_errors": 3
+      },
+      {
+        "jd_id": "JD034",
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "total_errors": 0
+      },
+      {
+        "jd_id": "JD035",
+        "tp": 5,
+        "fp": 1,
+        "fn": 0,
+        "total_errors": 1
+      },
+      {
+        "jd_id": "JD036",
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "total_errors": 1
+      },
+      {
+        "jd_id": "JD037",
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "total_errors": 1
+      },
+      {
+        "jd_id": "JD038",
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "total_errors": 0
+      },
+      {
+        "jd_id": "JD039",
+        "tp": 4,
+        "fp": 1,
+        "fn": 0,
+        "total_errors": 1
+      },
+      {
+        "jd_id": "JD040",
+        "tp": 4,
+        "fp": 2,
+        "fn": 0,
+        "total_errors": 2
+      },
+      {
+        "jd_id": "JD041",
+        "tp": 2,
+        "fp": 1,
+        "fn": 2,
+        "total_errors": 3
+      },
+      {
+        "jd_id": "JD042",
+        "tp": 3,
+        "fp": 0,
+        "fn": 1,
+        "total_errors": 1
+      },
+      {
+        "jd_id": "JD043",
+        "tp": 1,
+        "fp": 1,
+        "fn": 3,
+        "total_errors": 4
+      },
+      {
+        "jd_id": "JD044",
+        "tp": 3,
+        "fp": 1,
+        "fn": 1,
+        "total_errors": 2
+      },
+      {
+        "jd_id": "JD045",
+        "tp": 1,
+        "fp": 1,
+        "fn": 3,
+        "total_errors": 4
+      },
+      {
+        "jd_id": "JD046",
+        "tp": 3,
+        "fp": 1,
+        "fn": 2,
+        "total_errors": 3
+      },
+      {
+        "jd_id": "JD047",
+        "tp": 3,
+        "fp": 3,
+        "fn": 2,
+        "total_errors": 5
+      },
+      {
+        "jd_id": "JD048",
+        "tp": 5,
+        "fp": 1,
+        "fn": 1,
+        "total_errors": 2
+      },
+      {
+        "jd_id": "JD049",
+        "tp": 2,
+        "fp": 0,
+        "fn": 2,
+        "total_errors": 2
+      },
+      {
+        "jd_id": "JD050",
+        "tp": 3,
+        "fp": 1,
+        "fn": 1,
+        "total_errors": 2
+      }
+    ]
+  },
+  "error_breakdown": {
+    "false_positive_categories": {
+      "out_of_taxonomy_soft_skill": 16,
+      "non_canonical_alias": 18,
+      "suspected_domain_leakage": 12
+    },
+    "alias_classification": {
+      "unambiguous_aliases": {
+        "count": 16,
+        "mappings": {
+          "Excel": "Microsoft Excel",
+          "Financial Modeling": "Financial Modelling",
+          "JS": "JavaScript",
+          "ML": "Machine Learning",
+          "Node": "Node.js",
+          "Postgres": "PostgreSQL"
+        }
+      },
+      "context_dependent_aliases": {
+        "count": 2,
+        "mappings": {
+          "API": "REST APIs",
+          "Social Media": "Social Media Marketing"
+        },
+        "note": "Require explicit JD context; excluded in conservative Scenarios C and D."
+      },
+      "invalid_rejected_soft_skills": {
+        "count": 16,
+        "tags": [
+          "Communication",
+          "Leadership",
+          "Problem Solving",
+          "Teamwork",
+          "Time Management"
+        ]
+      }
+    },
+    "false_negatives_by_tier": {
+      "required_missed": 43,
+      "required_total": 177,
+      "required_recall_pct": 75.71,
+      "preferred_missed": 30,
+      "preferred_total": 50,
+      "preferred_recall_pct": 40.0
+    }
+  },
+  "evaluation_scenarios": {
+    "note": "Scenarios B, C, and D are counterfactual projections recalculated row-by-row on the 50 fictional JDs, not experimentally measured results on a held-out test set.",
+    "scenario_A_baseline_observed": {
+      "tp": 154,
+      "fp": 46,
+      "fn": 73,
+      "precision": 0.77,
+      "precision_pct": 77.0,
+      "precision_denominator": 200,
+      "recall": 0.6784,
+      "recall_pct": 67.84,
+      "recall_denominator": 227,
+      "f1": 0.7213,
+      "f1_pct": 72.13
+    },
+    "scenario_B_alias_normalization_all_accepted": {
+      "description": "Unambiguous (16) + context-verified (2: API in JD023, Social Media in JD045); out-of-taxonomy soft skills retained",
+      "tp": 172,
+      "fp": 28,
+      "fn": 55,
+      "precision": 0.86,
+      "precision_pct": 86.0,
+      "precision_denominator": 200,
+      "recall": 0.7577,
+      "recall_pct": 75.77,
+      "recall_denominator": 227,
+      "f1": 0.8056,
+      "f1_pct": 80.56
+    },
+    "scenario_C_conservative_alias_normalization": {
+      "description": "Unambiguous aliases only (16); context-dependent (API, Social Media) and soft skills retained as FPs",
+      "tp": 170,
+      "fp": 30,
+      "fn": 57,
+      "precision": 0.85,
+      "precision_pct": 85.0,
+      "precision_denominator": 200,
+      "recall": 0.7489,
+      "recall_pct": 74.89,
+      "recall_denominator": 227,
+      "f1": 0.7963,
+      "f1_pct": 79.63
+    },
+    "scenario_D_combined_conservative_fix": {
+      "description": "Unambiguous aliases normalized (16) + all remaining out-of-taxonomy tags rejected (16 soft skills + 2 unmapped context-dependent tags)",
+      "tp": 170,
+      "fp": 12,
+      "fn": 57,
+      "precision": 0.9341,
+      "precision_pct": 93.41,
+      "precision_denominator": 182,
+      "recall": 0.7489,
+      "recall_pct": 74.89,
+      "recall_denominator": 227,
+      "f1": 0.8313,
+      "f1_pct": 83.13
+    }
+  }
+}
