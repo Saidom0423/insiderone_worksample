@@ -37,7 +37,8 @@ This repository presents a complete, reproducible data-quality and error audit o
    - **Unambiguous aliases (`16` instances):** Safe spelling variants and exact 1-to-1 synonyms (`Excel` → `Microsoft Excel` ×5, `Financial Modeling` → `Financial Modelling` ×4, `Node` → `Node.js` ×4, `JS` → `JavaScript` ×1, `ML` → `Machine Learning` ×1, `Postgres` → `PostgreSQL` ×1).
    - **Context-dependent aliases (`2` instances):** Terms that are general or related rather than inherently equivalent—`API` → `REST APIs` (`JD023`) and `Social Media` → `Social Media Marketing` (`JD045`). While `JD023` explicitly requests `REST APIs` and `JD045` explicitly establishes marketing responsibilities (`"run campaigns on two channels"`, daily `Social Media Marketing`), these mappings require contextual evidence and are **rejected** in conservative normalization scenarios.
    - **Invalid / rejected aliases (`16` instances):** Out-of-taxonomy soft skills (`Leadership`, `Teamwork`, `Problem Solving`, `Communication`, `Time Management`) with no canonical equivalent in `data/skill-list.csv`.
-4. **Ambiguity Handling:** Generic team boilerplate (`"Good communication matters in this team."`, present in all 50 JDs) is excluded from ground truth because no soft skills exist in `data/skill-list.csv`.
+4. **Semantic Verification vs. String Matching:** Automated string matching against a taxonomy is **not** a sufficient ground-truth method for real-world JDs, where skills are often implied semantically without exact taxonomy labels. Here, all 50 JDs were manually read end-to-end to check whether generic task sentences (e.g., *"train and test models that rank products"*, *"close the books each month"*) implied any unstated taxonomy skill. Because this dataset is synthetically generated from explicit skill templates, every requested skill appears verbatim in the required/preferred clauses (e.g., in `JD013`, `"build and test the APIs behind the app"` is a generic role task while `REST APIs` is omitted from both Required and Preferred clauses, so it is not inferred). `scripts/verify_parsing.py` is used strictly as a **reproducible consistency and zero-leftover-token check** on this structured dataset, not as a substitute for semantic human judgment.
+5. **Ambiguity Handling:** Generic team boilerplate (`"Good communication matters in this team."`, present in all 50 JDs) is excluded from ground truth because no soft skills exist in `data/skill-list.csv`.
 
 ---
 
@@ -114,6 +115,6 @@ pip install -r requirements.txt
 ---
 
 ## 10. Limitations & Future Improvements
-- **Synthetic & small dataset:** The 50 JDs follow a uniform template; real-world JDs have noisier formatting and implicit requirements.
+- **Synthetic & small dataset:** The 50 JDs follow a uniform template; real-world JDs contain noisier phrasing and implicit requirements where string-matching checks cannot replace human semantic annotation (or rubric-guided LLM-as-judge evaluation with human spot-checks).
 - **No model-internals access:** Suspected company-name leakage cannot be causally verified without attention/saliency inspection or counterfactual perturbations.
 - **Next steps:** (1) Mask `company` metadata from the tagger prompt to mitigate suspected domain leakage; (2) improve preferred-skill recall (`40.00%` baseline) via section-aware prompting or fine-tuning on nice-to-have clauses.
